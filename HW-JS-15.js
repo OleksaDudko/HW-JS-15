@@ -178,7 +178,7 @@ const calculateTotalBalance = users => {
 
 console.log(calculateTotalBalance(users)); // 20916
 
-
+// ==========================================================================================================
 
 // Масив імен всіх користувачів у яких є друг із зазначеним ім'ям.
 
@@ -189,7 +189,7 @@ const getUsersWithFriend = (users, friendName) => {
 console.log(getUsersWithFriend(users, 'Briana Decker')); // [ 'Sharlene Bush', 'Sheree Anthony' ]
 console.log(getUsersWithFriend(users, 'Goldie Gentry')); // [ 'Elma Head', 'Sheree Anthony' ]
 
-
+// ==============================================================================================================
 
 // Масив імен (поле name) людей, відсортованих в залежності від кількості їх друзів (поле friends)
 
@@ -200,7 +200,7 @@ const getNamesSortedByFriendsCount = users => {
 console.log(getNamesSortedByFriendsCount(users));
 // [ 'Moore Hensley', 'Sharlene Bush', 'Elma Head', 'Carey Barr', 'Blackburn Dotson', 'Sheree Anthony', 'Ross Vazquez' ]
 
-
+// ==================================================================================================================
 
 // Отримати масив всіх умінь всіх користувачів (поле skills), при цьому не має бути повторюваних умінь і вони повинні бути відсортовані в алфавітному порядку.
 
